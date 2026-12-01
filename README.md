@@ -25,3 +25,9 @@ Listas no formato do Saimo TV.
 - `https://raw.githubusercontent.com/ItaloQroz/lista-SAIMO/main/listas/2-series.m3u`
 - `https://raw.githubusercontent.com/ItaloQroz/lista-SAIMO/main/listas/3-series.m3u`
 - `https://raw.githubusercontent.com/ItaloQroz/lista-SAIMO/main/listas/4-series.m3u`
+
+## Canais públicos e gratuitos
+
+13 mil fontes de canais abertos (iptv-org, Pluto TV, emissoras abertas), sem duplicatas:
+
+- `https://raw.githubusercontent.com/ItaloQroz/lista-SAIMO/main/listas/0-canais-publicos.m3u`
